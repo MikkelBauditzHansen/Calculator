@@ -1,0 +1,18 @@
+body {
+    background-color: #f4f6f9;
+}
+
+.calculator {
+    max-width: 350px;
+    margin: 80px auto;
+}
+
+.display {
+    font-size: 1.8rem;
+    text-align: right;
+}
+
+select,
+button {
+    height: 50px;
+}
